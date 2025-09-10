@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Attendance System</h1>
+        
+        <div class="attendance-form">
+            <input type="text" id="studentName" placeholder="Enter student name" required>
+            <button onclick="markAttendance()">Mark Present</button>
+        </div>
+        
+        <div class="attendance-list">
+            <h2>Present Students</h2>
+            <ul id="attendanceList"></ul>
+        </div>
+        
+        <div class="stats">
+            <p>Total Present: <span id="totalCount">0</span></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
